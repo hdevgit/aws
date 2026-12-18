@@ -1,0 +1,7 @@
+services:
+  aws:
+    build: .
+    ports:
+      - "5600:5600"
+    env_file:
+      - .env
