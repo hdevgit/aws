@@ -17,7 +17,7 @@ app.get("/", (req, res) => {
 app.get("/api/hello", (req, res) => {
     res.status(200).json({
         success: true,
-        message: "Hello!"
+        message: "Hello! Guys Chai Pilo Pape Khalo"
     });
 });
 
